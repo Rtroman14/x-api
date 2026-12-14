@@ -1,5 +1,5 @@
 {
-    "lastRunDate": "2026-12-11",
+    "lastRunDate": "2026-12-14",
     "coveredStoryIds": [
         "https://claude.com/blog/build-plugins-for-claude",
         "https://vercel.com/blog/state-of-agent-skills",
@@ -1258,6 +1258,14 @@
         "2131129665146474511",
         "https://grok.com/product/bot/changelog#v1.10.0",
         "https://grok.com/product/bot/changelog#android-v1.31.0",
-        "https://vercel.com/blog/the-state-of-production-ai-in-2026"
+        "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "2131471230297653451",
+        "2131439065803444528",
+        "2131425756920304017",
+        "2131436802481467495",
+        "2132211481181856252",
+        "2132211862934634724",
+        "2131832930519711874",
+        "https://grok.com/product/bot/changelog#v1.11.1"
     ]
 }
