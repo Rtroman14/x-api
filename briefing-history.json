@@ -1,5 +1,5 @@
 {
-    "lastRunDate": "2026-12-23",
+    "lastRunDate": "2026-12-25",
     "coveredStoryIds": [
         "https://claude.com/blog/build-plugins-for-claude",
         "https://vercel.com/blog/state-of-agent-skills",
@@ -1372,6 +1372,13 @@
         "2135437161763844393",
         "2135437279543836762",
         "2135511441415491678",
-        "https://claude.com/resources/articles/claude-3d-builds"
+        "https://claude.com/resources/articles/claude-3d-builds",
+        "2135828462955081861",
+        "2135828464267915491",
+        "2135787541269709288",
+        "2135787538702860373",
+        "2135787543794975006",
+        "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+        "2135846771968655563"
     ]
 }
